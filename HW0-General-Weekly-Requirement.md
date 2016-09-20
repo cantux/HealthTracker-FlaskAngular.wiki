@@ -6,7 +6,7 @@ Also, we will use the project repository continuously to document all relevant i
 
 More specificallty the following are expected on an ongoing basis:
 
-A Tracking Work
+## A Tracking Work
 
 ◦ Create issues in your project repository, make sure you track the time you spend on issues.
 
@@ -25,7 +25,7 @@ You must have at least the following information about work
 	▪ actual
 	▪ category/type
 
-B Keeping Project Repository Up To Date
+## B Keeping Project Repository Up To Date
 
 Document your notes (research, related links, descriptions, requirements, design, etc.) on
 your project repository. 
