@@ -1,13 +1,23 @@
 Welcome to the Fall2016Swe57cant wiki!
 
 I will be using 
+
 -Project Libre for project time estimation.
+
 -Zenhub for Kanban board
+
 -Toggl for time tracking
 
+***
+
 Labels speak for themselves:
+
 server-side
+
 client-side
+
 infra
+
 documentation
+
 continuous
