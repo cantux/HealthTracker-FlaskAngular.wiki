@@ -21,3 +21,7 @@ infra
 documentation
 
 continuous
+
+***
+
+Estimations assume a 4 hour work day. ex: 0.5 means 2 hours
