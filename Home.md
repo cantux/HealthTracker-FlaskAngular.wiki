@@ -8,6 +8,8 @@ I will be using
 
 -Toggl for time tracking
 
+-Balsamiq for mockups
+
 ***
 
 Labels speak for themselves:
