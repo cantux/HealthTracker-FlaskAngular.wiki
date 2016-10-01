@@ -2,7 +2,7 @@ Welcome to the Fall2016Swe57cant wiki!
 
 I will be using 
 
--Project Libre for project time estimation.
+-Smartsheet with Cloudpipes for Gantt PERT charts
 
 -Zenhub for Kanban board
 
